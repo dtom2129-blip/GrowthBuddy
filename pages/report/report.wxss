@@ -1,0 +1,83 @@
+.report-head {
+  padding-top: 14rpx;
+}
+
+.tag-title {
+  margin-top: 14rpx;
+  color: #2f4858;
+}
+
+.role-card {
+  margin-top: 22rpx;
+  border-radius: 22rpx;
+  background: linear-gradient(150deg, #fff1df, #e7f6ee);
+  padding: 30rpx;
+  box-shadow: 0 12rpx 36rpx rgba(91, 74, 45, 0.08);
+}
+
+.role-label {
+  color: #d87335;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.role-name {
+  margin-top: 12rpx;
+  color: #2f4858;
+  font-size: 56rpx;
+  font-weight: 900;
+}
+
+.role-title {
+  margin-top: 10rpx;
+  color: #3f7661;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.role-trait {
+  margin-top: 18rpx;
+  color: #52656d;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.summary {
+  margin-top: 22rpx;
+  color: #52656d;
+  font-size: 29rpx;
+  line-height: 1.65;
+}
+
+.block-title {
+  color: #2f4858;
+  font-size: 31rpx;
+  font-weight: 800;
+  margin-bottom: 24rpx;
+}
+
+.focus-title {
+  margin-top: 34rpx;
+}
+
+.suggestion {
+  color: #52656d;
+  font-size: 28rpx;
+  line-height: 1.6;
+  margin-top: 18rpx;
+}
+
+.share-button {
+  margin-top: 20rpx;
+}
+
+.plain-restart {
+  margin-top: 28rpx;
+  color: #7b8b91;
+  background: transparent;
+  font-size: 28rpx;
+}
+
+.plain-restart::after {
+  border: 0;
+}

@@ -1,0 +1,98 @@
+page {
+  min-height: 100%;
+  background: #fff8ed;
+  color: #263238;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 40rpx 32rpx 56rpx;
+}
+
+.section {
+  margin-top: 28rpx;
+}
+
+.card {
+  border-radius: 16rpx;
+  background: #ffffff;
+  box-shadow: 0 12rpx 36rpx rgba(91, 74, 45, 0.08);
+  padding: 32rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #2f4858;
+}
+
+.subtitle {
+  margin-top: 20rpx;
+  color: #667780;
+  font-size: 30rpx;
+  line-height: 1.6;
+}
+
+.primary-button,
+.secondary-button {
+  width: 100%;
+  height: 92rpx;
+  border-radius: 46rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 92rpx;
+}
+
+.primary-button {
+  color: #ffffff;
+  background: #ff8a4c;
+}
+
+.secondary-button {
+  color: #ff7a3d;
+  background: #fff0e7;
+}
+
+.primary-button::after,
+.secondary-button::after {
+  border: 0;
+}
+
+.muted {
+  color: #7b8b91;
+}
+
+.disclaimer {
+  margin-top: 28rpx;
+  border-radius: 14rpx;
+  background: #fff3db;
+  color: #7a663d;
+  font-size: 24rpx;
+  line-height: 1.55;
+  padding: 22rpx 24rpx;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18rpx;
+}
+
+.pill {
+  border: 2rpx solid #f2dfc4;
+  border-radius: 999rpx;
+  color: #52656d;
+  font-size: 28rpx;
+  padding: 18rpx 24rpx;
+  background: #fffdf8;
+}
+
+.pill.active {
+  border-color: #ff9d66;
+  background: #fff0e7;
+  color: #d85f25;
+  font-weight: 600;
+}

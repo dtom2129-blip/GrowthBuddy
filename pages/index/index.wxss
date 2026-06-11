@@ -1,0 +1,50 @@
+.index-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  padding-top: 80rpx;
+}
+
+.badge {
+  display: inline-flex;
+  margin-bottom: 28rpx;
+  border-radius: 999rpx;
+  background: #e8f7ef;
+  color: #3d7b64;
+  font-size: 24rpx;
+  font-weight: 600;
+  padding: 12rpx 18rpx;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+  margin-top: 56rpx;
+}
+
+.feature {
+  border-radius: 16rpx;
+  background: #ffffff;
+  padding: 28rpx 24rpx;
+  box-shadow: 0 12rpx 32rpx rgba(91, 74, 45, 0.08);
+}
+
+.feature-title {
+  color: #2f4858;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.feature-desc {
+  margin-top: 14rpx;
+  color: #667780;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.start {
+  margin-top: 70rpx;
+}

@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="title small-title">7 天成长任务</view>
+  <view class="subtitle">每天一个轻量亲子活动，建议在孩子状态放松时完成。</view>
+
+  <view class="timeline">
+    <view wx:for="{{plan}}" wx:key="day" class="task card">
+      <view class="day">第 {{item.day}} 天</view>
+      <view class="task-title">{{item.title}}</view>
+      <view class="task-row">
+        <text class="label">玩法</text>
+        <text class="content">{{item.play}}</text>
+      </view>
+      <view class="task-row">
+        <text class="label">目标</text>
+        <text class="content">{{item.goal}}</text>
+      </view>
+      <view class="duration">建议时长：{{item.duration}}</view>
+    </view>
+  </view>
+
+  <view class="disclaimer">任务以陪伴和观察为主，不需要强迫完成；孩子愿意参与就是很好的开始。</view>
+</view>

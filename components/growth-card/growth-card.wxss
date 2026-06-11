@@ -1,0 +1,64 @@
+.growth-card {
+  border-radius: 24rpx;
+  background: linear-gradient(160deg, #fff7df, #e8f7ef);
+  border: 2rpx solid rgba(255, 184, 112, 0.35);
+  box-shadow: 0 16rpx 42rpx rgba(91, 74, 45, 0.1);
+  padding: 34rpx;
+  color: #2f4858;
+}
+
+.eyebrow {
+  color: #d87335;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.tag {
+  margin-top: 12rpx;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.character {
+  margin-top: 18rpx;
+  color: #2f4858;
+  font-size: 54rpx;
+  font-weight: 900;
+}
+
+.name {
+  margin-top: 10rpx;
+  color: #617178;
+  font-size: 26rpx;
+}
+
+.keyword {
+  display: inline-flex;
+  margin-top: 32rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.78);
+  color: #3f7661;
+  font-size: 28rpx;
+  font-weight: 700;
+  padding: 16rpx 22rpx;
+}
+
+.comment {
+  margin-top: 28rpx;
+  color: #465a62;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.qr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 156rpx;
+  height: 156rpx;
+  margin-top: 32rpx;
+  border-radius: 18rpx;
+  background: #ffffff;
+  color: #9aa5a9;
+  font-size: 22rpx;
+}

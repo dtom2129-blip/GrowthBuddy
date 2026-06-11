@@ -1,0 +1,9 @@
+<view class="score-bar">
+  <view class="score-head">
+    <text>{{label}}</text>
+    <text class="score">{{score}}</text>
+  </view>
+  <view class="track">
+    <view class="fill" style="width: {{score}}%;"></view>
+  </view>
+</view>

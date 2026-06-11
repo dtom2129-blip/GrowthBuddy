@@ -1,0 +1,35 @@
+.small-title {
+  font-size: 42rpx;
+}
+
+.field-label {
+  color: #2f4858;
+  font-size: 28rpx;
+  font-weight: 700;
+  margin-bottom: 18rpx;
+}
+
+.age-label {
+  margin-top: 32rpx;
+}
+
+.input,
+.picker {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 88rpx;
+  border: 2rpx solid #f1dfc8;
+  border-radius: 14rpx;
+  background: #fffdf8;
+  color: #2f4858;
+  font-size: 30rpx;
+  padding: 22rpx 24rpx;
+}
+
+.concern-row {
+  margin-top: 18rpx;
+}
+
+.next-button {
+  margin-top: 58rpx;
+}

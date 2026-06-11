@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/profile/profile",
+    "pages/assessment/assessment",
+    "pages/report/report",
+    "pages/plan/plan"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI儿童成长测评",
+    "navigationBarBackgroundColor": "#fff8ed",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fff8ed"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

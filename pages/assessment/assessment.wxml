@@ -1,0 +1,32 @@
+<view class="page">
+  <view class="topline">
+    <text>第 {{currentIndex + 1}} / {{questions.length}} 题</text>
+    <text>{{progress}}%</text>
+  </view>
+  <view class="progress-track">
+    <view class="progress-fill" style="width: {{progress}}%;"></view>
+  </view>
+
+  <view wx:if="{{questions.length}}" class="question-card card">
+    <view class="dimension">成长观察</view>
+    <view class="question">{{questions[currentIndex].question}}</view>
+
+    <view class="options">
+      <view
+        wx:for="{{questions[currentIndex].options}}"
+        wx:key="text"
+        class="option {{selectedIndex === index ? 'active' : ''}}"
+        data-index="{{index}}"
+        bindtap="selectOption"
+      >
+        <text class="option-code">{{item.code}}</text>
+        <text class="option-text">{{item.text}}</text>
+      </view>
+    </view>
+  </view>
+
+  <button class="primary-button next-button" bindtap="nextQuestion">
+    {{currentIndex === questions.length - 1 ? '生成成长报告' : '下一题'}}
+  </button>
+  <view class="disclaimer">请按孩子近期日常表现选择更接近的描述，结果仅用于家庭陪伴参考。</view>
+</view>

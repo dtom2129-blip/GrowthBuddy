@@ -1,0 +1,22 @@
+<view class="page index-page">
+  <view class="hero">
+    <view class="badge">0-6 岁家庭教育参考</view>
+    <view class="title">AI 儿童成长测评</view>
+    <view class="subtitle">通过 3 分钟互动测评，了解孩子当前发展特点，生成专属成长建议。</view>
+  </view>
+
+  <view class="feature-grid">
+    <view class="feature">
+      <view class="feature-title">成长画像</view>
+      <view class="feature-desc">聚焦语言、认知、专注、社交情绪等能力。</view>
+    </view>
+    <view class="feature">
+      <view class="feature-title">7 天陪伴</view>
+      <view class="feature-desc">给出低压力、可执行的亲子任务。</view>
+    </view>
+  </view>
+
+  <button class="primary-button start" bindtap="startAssessment">开始测评</button>
+
+  <view class="disclaimer">本测评结果仅作为家庭陪伴和早期教育参考，不构成医学诊断、心理诊断或专业发育评估。如家长对孩子发育情况有明显担忧，请咨询专业医生或儿童发展相关专业人士。</view>
+</view>

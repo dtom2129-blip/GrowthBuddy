@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "成长报告",
+  "usingComponents": {
+    "score-bar": "/components/score-bar/score-bar",
+    "growth-card": "/components/growth-card/growth-card"
+  }
+}

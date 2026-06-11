@@ -1,0 +1,53 @@
+<view class="page" wx:if="{{assessment}}">
+  <view class="report-head">
+    <view class="muted">{{assessment.childName}}的趣味成长画像</view>
+    <view class="role-card">
+      <view class="role-label">本周成长角色</view>
+      <view class="role-name">{{assessment.report.characterName}}</view>
+      <view class="role-title">{{assessment.report.characterTitle}}</view>
+      <view class="role-trait">{{assessment.report.characterTrait}}</view>
+    </view>
+    <view class="title tag-title">{{assessment.report.tag}}</view>
+    <view class="summary">{{assessment.report.summary}}</view>
+  </view>
+
+  <view class="card section">
+    <view class="block-title">能力观察</view>
+    <score-bar wx:for="{{scoreList}}" wx:key="key" label="{{item.label}}" score="{{item.score}}" />
+  </view>
+
+  <view class="card section">
+    <view class="block-title">优势能力</view>
+    <view class="pill-row">
+      <view wx:for="{{assessment.report.strengths}}" wx:key="*this" class="pill active">{{item}}</view>
+    </view>
+    <view class="block-title focus-title">本周可重点陪伴</view>
+    <view class="pill-row">
+      <view wx:for="{{assessment.report.focusAreas}}" wx:key="*this" class="pill">{{item}}</view>
+    </view>
+  </view>
+
+  <view class="card section">
+    <view class="block-title">本周亲子陪伴建议</view>
+    <view wx:for="{{assessment.report.suggestions}}" wx:key="*this" class="suggestion">{{index + 1}}. {{item}}</view>
+  </view>
+
+  <view class="section">
+    <button class="primary-button" bindtap="goPlan">查看 7 天成长任务</button>
+    <button class="secondary-button share-button" open-type="share">分享成长卡片</button>
+  </view>
+
+  <view class="section">
+    <growth-card
+      child-name="{{assessment.childName}}"
+      tag="{{assessment.report.tag}}"
+      character-name="{{assessment.report.characterName}}"
+      character-title="{{assessment.report.characterTitle}}"
+      keyword="{{assessment.report.keyword}}"
+      comment="{{assessment.report.positiveComment}}"
+    />
+  </view>
+
+  <button class="plain-restart" bindtap="restart">重新测评</button>
+  <view class="disclaimer">本测评结果仅作为家庭陪伴和早期教育参考，不构成医学诊断、心理诊断或专业发育评估。如家长对孩子发育情况有明显担忧，请咨询专业医生或儿童发展相关专业人士。</view>
+</view>

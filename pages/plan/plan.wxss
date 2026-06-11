@@ -1,0 +1,54 @@
+.small-title {
+  font-size: 42rpx;
+}
+
+.timeline {
+  margin-top: 36rpx;
+}
+
+.task {
+  margin-top: 22rpx;
+}
+
+.day {
+  display: inline-flex;
+  border-radius: 999rpx;
+  background: #e8f7ef;
+  color: #3d7b64;
+  font-size: 24rpx;
+  font-weight: 700;
+  padding: 10rpx 18rpx;
+}
+
+.task-title {
+  margin-top: 20rpx;
+  color: #2f4858;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.task-row {
+  display: flex;
+  gap: 18rpx;
+  margin-top: 20rpx;
+}
+
+.label {
+  color: #d87335;
+  font-size: 26rpx;
+  font-weight: 700;
+  flex: 0 0 64rpx;
+}
+
+.content {
+  color: #52656d;
+  font-size: 28rpx;
+  line-height: 1.55;
+  flex: 1;
+}
+
+.duration {
+  margin-top: 22rpx;
+  color: #7b8b91;
+  font-size: 26rpx;
+}
