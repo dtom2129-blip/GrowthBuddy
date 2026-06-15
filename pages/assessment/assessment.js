@@ -2,6 +2,7 @@ const { getQuestionsByAge } = require('../../utils/questions');
 const { calculateScores } = require('../../utils/scoring');
 const { generateAIReport } = require('../../utils/reportGenerator');
 const { generateSevenDayPlan } = require('../../utils/planGenerator');
+const { submitAssessmentReport } = require('../../services/api');
 
 Page({
   data: {
@@ -66,9 +67,32 @@ Page({
       return;
     }
 
-    const scores = calculateScores(this.data.questions, answers);
-    const report = generateAIReport(this.data.profile, scores);
-    const sevenDayPlan = generateSevenDayPlan(report, scores);
+    wx.showLoading({ title: '生成报告中' });
+    submitAssessmentReport({
+      childName: this.data.profile.childName,
+      ageRange: this.data.profile.ageRange,
+      concerns: this.data.profile.concerns
+    }, answers)
+      .then((remoteResult) => {
+        this.saveAndGoReport({
+          answers,
+          scores: remoteResult.scores,
+          report: remoteResult.report,
+          sevenDayPlan: remoteResult.sevenDayPlan
+        });
+      })
+      .catch(() => {
+        const scores = calculateScores(this.data.questions, answers);
+        const report = generateAIReport(this.data.profile, scores);
+        const sevenDayPlan = generateSevenDayPlan(report, scores);
+        this.saveAndGoReport({ answers, scores, report, sevenDayPlan });
+      })
+      .finally(() => {
+        wx.hideLoading();
+      });
+  },
+
+  saveAndGoReport({ answers, scores, report, sevenDayPlan }) {
     const app = getApp();
     app.saveAssessment({
       ...this.data.profile,

@@ -41,7 +41,21 @@ cloudfunctions/
 - 根据优势维度匹配正向趣味成长角色，如哪吒、孙悟空、阿凡提等，让报告更适合亲子分享。
 - 根据测评结果生成 7 天亲子陪伴任务。
 - 展示不含详细分数的成长分享卡。
+- 支持配置 Spring Boot 后端 API，优先请求后端生成报告，失败时自动使用本地规则兜底。
 - 全流程本地存储，不上传照片、视频、音频或测评数据。
+
+## 后端 API 配置
+
+后端部署到阿里云并配置 HTTPS 域名后，修改：
+
+```js
+// services/config.js
+module.exports = {
+  apiBaseUrl: 'https://api.your-domain.com'
+};
+```
+
+`apiBaseUrl` 为空时，小程序保持纯本地规则生成报告。
 
 ## 后续扩展点
 
